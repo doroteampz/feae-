@@ -10,7 +10,7 @@ const publications = [
   { icon: BookOpen, title: "Revista DYLE N.º29 ", desc: "Dirección y Liderazgo Educativo.", href: "https://dyle.es/wp-content/uploads/flipbook/29/mobile/index.html#p=1", action: "Visitar" },
   { icon: BookOpen, title: "Revista DYLE N.º30", desc: "Dirección y Liderazgo Educativo.", href: "https://dyle.es/wp-content/uploads/flipbook/30/mobile/index.html", action: "Visitar" },
   { icon: FileText, title: "Revista Forum Nº 49", desc: "Última edición de la revista nacional FEAE.", href: "/docs/ForumAragon-49.pdf", action: "Leer" },
-];];
+];
 
 const Revistas = () => (
   <>
